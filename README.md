@@ -52,6 +52,6 @@ Enter both players' names, choose a preset (`1`) or random (`2`) arena, then tak
 - [ ] Accuracy should equal hits ÷ shots fired × 100.
 
 ## Team
-- **Abeer Abu Shiekah**: Player and Game classes
-- **Qmasha Almansoori**
-- **[Team member 3]**
+- Abeer Abu Shiekah
+- Qmasha Almansoori
+- Omaima Amer
